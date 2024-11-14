@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block page_title %}
+    {{ month|title }}'s Challenges
+{% endblock page_title %}
+
+{% block css_files %}
+    <link rel="stylesheet" href="{% static "challenges/challenges.css" %}">
+    <link rel="stylesheet" href="{% static "challenges/includes/btn_add.css" %}">
+{% endblock css_files %}
+
+{% block content %}
+        <main class="main">
+            <h1>{{ month|title }}'s Challenges</h1>
+            <section class="main__includes">
+                {% include "challenges/includes/new_challenge.html" %}
+                {% include "challenges/includes/new_goal.html" %}
+                {% include "challenges/includes/new_skill.html" %}
+            </section>
+            <ul class="main__challenges">
+                {% for challenge in challenges %}
+                    <li class="challenge">
+                        <article class="challenge">
+                            <a href="{% url "challenge" month=month slug=challenge.slug %}">
+                                <h2>{{ challenge.title|title }}</h2>
+                                {% if challenge.description != "" %}
+                                    <p>{{ challenge.description }}</p>
+                                {% else %}
+                                    <p>This challenge has no description yet.</p>
+                                {% endif %}
+                            </a>
+                        </article>
+                    </li>
+                {% endfor %}
+            </ul>
+        </main>
+{% endblock content %}

@@ -1,1 +1,3 @@
 # django-challenges
+
+It's a web application that proposes a couple of inspiring challenges according to the guest's professional domain and his level ...

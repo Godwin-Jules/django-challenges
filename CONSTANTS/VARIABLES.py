@@ -8,12 +8,15 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # SETTINGS GENERALS INFORMATIONS
 SECRET_KEY = 'django-insecure-g&5k=u3)w=b9-t61pz#&j@j_amn4f2)lm^&fhn)jfe^r+u6mqy'
 DEBUG = True
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "localhost",
+    "django-challenges.onrender.com"
+]
 
 # TEMPLATES_DIRS = None
 
+STATIC_ROOT = BASE_DIR / "staticfiles"
 STATIC_URL = 'static/'
-# STATIC_ROOT = None
 
 STATICFILES_DIRS = [
     BASE_DIR / 'static'

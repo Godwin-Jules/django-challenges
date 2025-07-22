@@ -149,7 +149,6 @@ class AddSkillView(View):
 class AddChallengeView(View):
     def get(self, request):
         challenge_form = ChallengeForm()
-        print(challenge_form)
         return render(request, "challenges/add_challenge.html", {"challenge_form": challenge_form})
 
 

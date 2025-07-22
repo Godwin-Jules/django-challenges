@@ -7,7 +7,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent.parent
 
 # SETTINGS GENERALS INFORMATIONS
 SECRET_KEY = 'django-insecure-g&5k=u3)w=b9-t61pz#&j@j_amn4f2)lm^&fhn)jfe^r+u6mqy'
-DEBUG = True
+DEBUG = False
 ALLOWED_HOSTS = [
     "localhost",
     "django-challenges.onrender.com",

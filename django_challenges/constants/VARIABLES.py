@@ -11,6 +11,8 @@ DEBUG = False
 ALLOWED_HOSTS = [
     "localhost",
     "django-challenges.onrender.com",
+    "djangochallenges.netlify.app",
+    "*",
 ]
 
 # TEMPLATES_DIRS = None
